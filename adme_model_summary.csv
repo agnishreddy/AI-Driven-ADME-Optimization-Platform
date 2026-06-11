@@ -1,0 +1,4 @@
+Model,Algorithm,Task,ROC-AUC / R2,CV_Mean,CV_Std
+Oral Bioavailability,Random Forest,Classification,0.867,0.874,0.072
+BBB Penetration,XGBoost,Classification,1.000,nan,nan
+Metabolic Clearance,Random Forest,Regression,0.562,0.262,0.152
